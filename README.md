@@ -45,7 +45,7 @@ Level-0 seeds (fallseed-ifa, fallseed-law, fallseed-clinic, etc.) package **one 
 
 ## Cosmology
 
-Prime **1193**, spine-clean mod 127 = 50 = 2·5². Seed level **1** (first level above vertical seeds). Mesh channel `fall-compliance`. Bundle roles framework-switcher / controls-register / evidence-library / audit-cycle. Seal **◊·κ=1**.
+Prime **1193**, spine-clean mod 127 = 50 = 2·5². Seed level **1** (first level above vertical seeds). Mesh channel `fall-compliance`. Bundle roles framework-switcher / controls-register / evidence-library / audit-cycle. Seal ****.
 
 Part of the FallSeed family — see [www.ai-nativesolutions.com](https://www.ai-nativesolutions.com).
 
